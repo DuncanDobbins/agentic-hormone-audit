@@ -1,0 +1,11 @@
+[audit]
+method_framing = "Codex-orchestrated evidence extraction and adjudication with deterministic statistical verification."
+enabled_check_types = ["sprite_error", "range_plausibility_error"]
+
+[corpus]
+required_metadata_fields = ["title", "journal", "year", "eligibility_status", "in_scope"]
+
+[public_release]
+max_snippet_chars = 320
+forbidden_extensions = [".pdf"]
+forbidden_field_names = ["full_text", "page_text", "raw_text"]

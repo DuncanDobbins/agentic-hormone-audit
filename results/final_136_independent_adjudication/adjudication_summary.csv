@@ -1,0 +1,12 @@
+metric,value
+papers_adjudicated,136
+confirmed_error,9
+no_error,75
+unresolved,52
+no_sample_reviewed,60
+no_sample_confirmed_misses,1
+no_sample_unresolved,21
+no_sample_miss_proportion,0.016667
+no_sample_exact_95ci_lower,0.000422
+no_sample_exact_95ci_upper,0.089399
+no_expansion_triggered,true

@@ -1,0 +1,26 @@
+.DS_Store
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Never publish source manuscripts or private audit evidence.
+data/
+artifacts/
+research_runs/
+tmp/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# The only approved generated PDF and ZIP are force-added by path below.
+!results/final_136_independent_adjudication/publication_evidence_packet_public_safe.pdf
+!release_assets/independent_adjudication_public_safe.zip
+
